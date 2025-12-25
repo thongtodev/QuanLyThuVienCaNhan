@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QuanLyThuVienCaNhan">
+        <activity
+            android:name=".MainThongKeAdmin"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainMyLibrary"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- CHỈ 1 LAUNCHER: Splash -->
+        <activity
+            android:name=".MainSplash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainHome"
+            android:exported="true" />
+        <activity
+            android:name=".MainLogin"
+            android:exported="true" />
+        <activity
+            android:name=".MainRegister"
+            android:exported="true" />
+        <activity
+            android:name=".MainUserBookList"
+            android:exported="true" />
+        <activity
+            android:name=".MainBookDetailUser"
+            android:exported="true" />
+        <activity
+            android:name=".MainCrudSach"
+            android:exported="true" />
+        <activity
+            android:name=".MainCrudTheloai"
+            android:exported="true" />
+        <activity
+            android:name=".MainThongKe"
+            android:exported="true" />
+        <activity
+            android:name=".MainTimKiemSach"
+            android:exported="true" />
+        <activity
+            android:name=".MainQuanLyTheLoai"
+            android:exported="true" />
+        <activity
+            android:name=".MainPhanLoaiSach"
+            android:exported="true" />
+        <activity
+            android:name=".mainQuanLySach"
+            android:exported="true" />
+    </application>
+
+</manifest>

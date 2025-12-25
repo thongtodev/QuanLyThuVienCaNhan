@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/menuSach"
+        android:title="📚 Quản lý sách"/>
+
+    <item android:id="@+id/menuSachCuaToi"
+        android:title="📚 Sách của tôi"/>
+
+    <item android:id="@+id/menuPhanLoai"
+        android:title="📂 Phân loại sách"/>
+
+    <item android:id="@+id/menuTheLoai"
+        android:title="🗂️ Quản lý thể loại"/>
+
+    <item android:id="@+id/menuTimKiem"
+        android:title="🔍 Tìm kiếm"/>
+
+    <item android:id="@+id/menuThongKe"
+        android:title="📊 Thống kê"/>
+
+    <item android:id="@+id/menuThongKeAdmin"
+        android:title="📊 Thống kê Admin"/>
+
+    <item android:id="@+id/menuLogout"
+        android:title="🚪 Đăng xuất"/>
+</menu>
